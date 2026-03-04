@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Serenity Chess</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header>
+        <h1>♟ Serenity Chess</h1>
+        <p>Focus mode chess with calm visuals and ambient sound cues.</p>
+      </header>
+
+      <main>
+        <section class="board-panel">
+          <div id="board" class="board" aria-label="Chess board"></div>
+          <div class="board-controls">
+            <button id="new-game">New Game</button>
+            <button id="flip-board">Flip Board</button>
+            <button id="undo-move">Undo</button>
+          </div>
+        </section>
+
+        <aside class="side-panel">
+          <div class="status-card">
+            <h2>Game Status</h2>
+            <p id="status">White to move</p>
+            <p id="turn-indicator">Turn: White</p>
+            <label class="sound-toggle">
+              <input id="sound-enabled" type="checkbox" checked />
+              Sound effects enabled
+            </label>
+          </div>
+
+          <div class="status-card">
+            <h2>Move List</h2>
+            <ol id="move-list"></ol>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <template id="promotion-template">
+      <div class="modal-backdrop">
+        <div class="modal">
+          <h3>Choose promotion</h3>
+          <div class="promotion-options"></div>
+        </div>
+      </div>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
